@@ -1,0 +1,17 @@
+{
+  "name": "KhetSaathi (खेतसाथी)",
+  "short_name": "KhetSaathi",
+  "description": "Har Kisan Ka Apna AI Saathi. Trusted bilingual AI farming companion for Indian farmers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F5ED",
+  "theme_color": "#102D1C",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

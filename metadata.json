@@ -1,0 +1,6 @@
+{
+  "name": "KrishiMitra AI",
+  "description": "Your Smart AI Farming Partner — From Seed to Harvest. Bilingual Hindi & English agriculture intelligence platform for Indian farmers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
